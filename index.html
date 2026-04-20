@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ullas Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+<h2>Ullas R</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+
+</nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+<img src="portfolio/image/ullas_49.jpg" alt="Ullas" class="profile-pic">
+<h1>Hi, I am Ullas</h1>
+<p>Electronics & Communication Engineer </p>
+<a href="#projects" class="btn">View My Projects</a>
+</section>
+
+<!-- About Section -->
+<section id="about">
+<h2>About Me</h2>
+<p>
+I am an 8th semester Electronics and Communication Engineering student at 
+The National Institute of Engineering, Mysore, with a keen interest in VLSI/Chip Design 
+and Hardware Verification. Outside of tech, I enjoy photography, travelling, and sports.
+</p>
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Digital Electronics</div>
+
+<div class="skill">RTL Design</div>
+
+<div class="skill">FPGA</div>
+
+<div class="skill">CMOS Technology</div>
+
+<div class="skill">Layout Design</div>
+
+<div class="skill">AI Tools</div>
+<div class="skill">PCB Design</div>
+<div class="skill">Analog Circuit Design</div>
+<div class="skill">UVM Verification</div>
+
+</div>
+
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects-container">
+
+<div class="project-card">
+<h3>Smart Home IoT System</h3>
+<p>
+Designed an automatic irrigation system using soil moisture sensing.
+Implemented control logic for pump and valve automation, reducing manual
+intervention and optimizing water usage.
+</p>
+</div>
+
+<div class="project-card">
+<h3>UVM-Based Verification of RTL Module</h3>
+<p>
+Built a complete UVM verification environment including driver,
+monitor, agent, and scoreboard. Applied constrained-random testing,
+functional coverage, assertions, and waveform-based debugging.
+</p>
+</div>
+
+<div class="project-card">
+<h3>RTL Design & FPGA Implementation</h3>
+<p>
+Designed and implemented digital circuits on an FPGA, focusing on
+optimizing performance and resource utilization.
+</p>
+</div>
+
+<div class="project-card">
+<h3>CMOS Logic Design</h3>
+<p>
+Performed transistor-level CMOS logic gate design and analysis
+focusing on delay, power consumption, and noise margins.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<div class="contact-container">
+
+<form id="contactForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Your Email" required>
+
+<textarea placeholder="Your Message" rows="5" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</div>
+
+<p id="successMsg"></p>
+
+</section>
+
+<!-- Footer -->
+<footer>
+<p>© 2026 Ullas</p>
+</footer>
+<p id="successMsg"></p>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
